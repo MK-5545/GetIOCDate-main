@@ -4411,3 +4411,10 @@
 2025-12-16 14:53:12,451 - root - DEBUG -   └─ 传感器: 门禁状态 | 状态: 0 | 值: 0
 2025-12-16 14:53:12,451 - root - DEBUG - 设备 ID: 1701040055 | 编号: RF-C.RF.M001/12.80-MJ | 位置: 主楼RF
 2025-12-16 14:53:12,451 - root - DEBUG -   └─ 传感器: 门禁状态 | 状态: 0 | 值: 0
+2025-12-16 15:31:41,890 - root - INFO - 日志系统配置完成。
+2025-12-16 15:32:24,653 - root - INFO - 日志系统配置完成。
+2025-12-16 15:32:24,655 - root - INFO - 当前模式: custom，仅请求配置的 1 个设备。
+2025-12-16 15:32:24,658 - urllib3.connectionpool - DEBUG - Starting new HTTP connection (1): 10.3.239.1:8081
+2025-12-16 15:32:25,061 - urllib3.connectionpool - DEBUG - http://10.3.239.1:8081 "GET /device-server/device/probe/activeRequest?code=nlb HTTP/1.1" 200 None
+2025-12-16 15:32:25,120 - root - INFO - [nlb] 请求成功，返回设备总数: 779
+2025-12-16 15:32:25,174 - root - INFO - [nlb] 成功保存 6232 条记录至 data_output\nlb_20251216.csv
