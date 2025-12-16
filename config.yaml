@@ -1,0 +1,13 @@
+# config.yaml
+http_request:
+  base_url: "http://{server_ip}:8081/device-server/device/probe/activeRequest"
+  server_ip: "10.3.239.1" 
+  port: 8081
+
+# 新增功能：控制读取哪些 code
+settings:
+  # 模式选择: "all" 表示读取 codes.txt 所有内容; "custom" 表示仅读取下方 selected_codes 列表
+  mode: "custom" 
+  selected_codes:
+    - "nlb"
+    

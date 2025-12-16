@@ -1,0 +1,29 @@
+# codes.txt - 设备功能代码与中文名称对照表
+# 格式: code,设备分类中文名称
+
+dbsb,电表 
+sbsb,水表 
+lighting_device,照明回路 
+qssx,摄像机（无数据） 
+nlb,能量表 
+jsk,集水坑（无数据） 
+fjpg,风机盘管 
+door,门禁设备 
+fire_yg,烟感 
+SPFJ,送排风机 
+fire_wg,温感（无数据） 
+fire_sb,手报（无数据） 
+fire_xb,消报（无数据） 
+fire_sg,声光（无数据） 
+fire_qd,切电（无数据） 
+snhj,室内环境（无数据） 
+fire_dqhz,电气火灾（无数据） 
+kqzl,空气质量 
+rhsjz,热回收机组（无数据） 
+ktjz,空调机组 
+xfjz_1,新风机组（无数据） 
+shsb,生活水泵（无数据） 
+tyn,太阳能 
+bpd,变配电（无数据） 
+DT,电梯（无数据） 
+fire_xfgb,消防广播（无数据）

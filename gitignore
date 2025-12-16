@@ -1,0 +1,29 @@
+# .gitignore
+
+# Python 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-file.txt
+.tox/
+.coverage
+.cache
+.hypothesis
+.pytest_cache/
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# IDE files (Example for VS Code and others)
+.vscode/
+.idea/
+
+# Custom Configuration (IMPORTANT: Avoid committing sensitive IPs/ports)
+# 假设 config.yaml 包含敏感信息（如服务器IP），如果不想提交，则取消注释
+# config.yaml
