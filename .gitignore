@@ -1,0 +1,29 @@
+# .gitignore
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-file.txt
+.tox/
+.coverage
+.cache
+.hypothesis
+.pytest_cache/
+htmlcov/
+dist/
+build/
+*.egg-info/
+
+# IDE files
+.vscode/
+.idea/
+
+# Project exclusions per request
+data_output/
+*.yaml
